@@ -1,0 +1,3 @@
+Para ejecutar el programa basta con iniciar SpringApplication desde el archivo Main.java que se encuentra dentro de la carpeta server. También puedes hacerlo desde el icono del proyecto seleccionando ese mismo archivo. Una vez en marcha, podrás realizar consultas desde Postman o directamente desde el localhost.
+
+Aun así, la forma más cómoda es ejecutar el Main.java que incluye varios métodos y una interfaz gráfica. Esta interfaz facilita el trabajo y permite visualizar todo de manera más clara y práctica.
